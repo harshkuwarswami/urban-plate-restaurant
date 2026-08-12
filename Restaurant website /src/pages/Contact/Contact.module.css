@@ -1,0 +1,376 @@
+/* Contact Page Styles */
+.page {
+  padding-top: var(--nav-height);
+}
+
+/* ── HERO ─────────────────────────────────────────────────────── */
+.hero {
+  position: relative;
+  height: 50vh;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+}
+
+.heroBgImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heroBgOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.heroEyebrow {
+  display: inline-block;
+  font-size: var(--text-xs);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+
+.heroTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(var(--text-4xl), 7vw, var(--text-6xl));
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: var(--space-4);
+}
+
+.heroDivider {
+  width: 56px;
+  height: 2px;
+  background: var(--color-primary);
+  margin: 0 auto var(--space-5);
+}
+
+.heroSub {
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+/* ── CONTACT GRID ─────────────────────────────────────────────── */
+.contactGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: var(--space-16);
+  align-items: start;
+}
+
+/* ── INFO COLUMN ──────────────────────────────────────────────── */
+.infoCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.infoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.infoIconBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: rgba(200, 169, 110, 0.1);
+  color: var(--color-primary);
+  border: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.infoLabel {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-1);
+}
+
+.infoText {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.infoLink {
+  font-size: var(--text-base);
+  color: var(--color-text);
+  transition: color var(--transition-fast);
+}
+
+.infoLink:hover {
+  color: var(--color-primary);
+}
+
+/* WhatsApp button */
+.waBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: #25D366;
+  color: white;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  transition: background var(--transition-fast), transform var(--transition-fast);
+  width: fit-content;
+}
+
+.waBtn:hover {
+  background: #1da851;
+  transform: translateY(-2px);
+}
+
+/* ── FORM COLUMN ──────────────────────────────────────────────── */
+.formCol {
+  background: var(--color-dark-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+}
+
+.formTitle {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+}
+
+.formDivider {
+  width: 48px;
+  height: 2px;
+  background: var(--color-primary);
+  margin-bottom: var(--space-6);
+}
+
+/* Contact Form fields */
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.cRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.cField {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.cLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cOptional {
+  font-size: var(--text-xs);
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--color-text-subtle);
+  font-weight: 400;
+}
+
+.cInput {
+  background: var(--color-dark-2);
+  border: 1.5px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  font-size: var(--text-base);
+  color: var(--color-text);
+  outline: none;
+  width: 100%;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  font-family: inherit;
+}
+
+.cInput::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.cInput:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(200, 169, 110, 0.12);
+}
+
+.cInputErr {
+  border-color: var(--color-error);
+}
+
+.cTextarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.6;
+}
+
+.cErr {
+  font-size: var(--text-xs);
+  color: var(--color-error);
+}
+
+/* Contact success */
+.contactSuccess {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-12) var(--space-6);
+  text-align: center;
+}
+
+.contactSuccessIcon {
+  color: var(--color-success);
+  animation: successPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes successPop {
+  from { transform: scale(0.4); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+.contactSuccess h3 {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  color: var(--color-text);
+}
+
+.contactSuccess p {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  max-width: 320px;
+  line-height: 1.7;
+}
+
+/* ── MAP ──────────────────────────────────────────────────────── */
+.mapSection {
+  position: relative;
+}
+
+.mapPlaceholder {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+}
+
+.mapImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(0.6) brightness(0.5);
+}
+
+.mapImgOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.mapOverlayContent {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.mapIcon {
+  color: var(--color-primary);
+}
+
+.mapAddress {
+  font-size: var(--text-base);
+  color: var(--color-white);
+  font-weight: 500;
+}
+
+.mapLink {
+  font-size: var(--text-sm);
+  color: var(--color-primary);
+  border-bottom: 1px solid var(--color-primary);
+  padding-bottom: 2px;
+  transition: opacity var(--transition-fast);
+}
+
+.mapLink:hover {
+  opacity: 0.7;
+}
+
+/* ── BOOKING SECTION ──────────────────────────────────────────── */
+.bookingSection {
+  background: var(--color-dark-2);
+  scroll-margin-top: var(--nav-height);
+}
+
+.bookingWrapper {
+  max-width: 680px;
+  margin: 0 auto;
+  background: var(--color-dark-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-10);
+}
+
+/* ── RESPONSIVE ───────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+}
+
+@media (max-width: 600px) {
+  .cRow {
+    grid-template-columns: 1fr;
+  }
+
+  .bookingWrapper {
+    padding: var(--space-6);
+    border-radius: var(--radius-xl);
+  }
+}

@@ -1,0 +1,63 @@
+/* SectionHeading Component */
+.wrapper {
+  margin-bottom: var(--space-12);
+}
+
+.align-center {
+  text-align: center;
+}
+
+.align-left {
+  text-align: left;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(var(--text-3xl), 4vw, var(--text-5xl));
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.15;
+  margin-bottom: var(--space-4);
+}
+
+.light .title {
+  color: var(--color-dark);
+}
+
+.divider {
+  display: block;
+  width: 56px;
+  height: 2px;
+  background: var(--color-primary);
+  margin: 0 auto var(--space-6);
+}
+
+.dividerLeft {
+  margin-left: 0;
+}
+
+.subtitle {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  max-width: 580px;
+  line-height: 1.75;
+}
+
+.align-center .subtitle {
+  margin: 0 auto;
+}
+
+.light .subtitle {
+  color: var(--color-text-subtle);
+}
